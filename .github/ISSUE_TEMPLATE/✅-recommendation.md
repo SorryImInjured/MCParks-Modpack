@@ -2,7 +2,7 @@
 name: "✅ Recommendation"
 about: Suggest an idea for the modpack!
 title: ''
-labels: ''
+labels: "\U0001F41B Bug"
 assignees: SorryImInjured
 
 ---
